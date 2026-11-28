@@ -1,6 +1,0 @@
-USE [ESPCustomApplication]
-GO
-
-IF SCHEMA_ID(N'srp') IS NULL
-    EXEC(N'CREATE SCHEMA [srp] AUTHORIZATION [dbo]');
-GO
