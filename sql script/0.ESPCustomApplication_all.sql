@@ -26,12 +26,6 @@ SELECT * FROM [esp].[staging_crawlprojectjob_backlog] order by id desc
 SELECT * FROM [esp].[staging_crawlprojectjob_backlog_folder] order by folderid desc
 SELECT * FROM [esp].[projectjob_transactiondetail] where projectid = '170' order by id desc
 
-
-SELECT * from [esp].[archived_crawlprojectjob] 
-SELECT * FROM [esp].[archived_crawlprojectjob_backlog] where sourcelocation = 2000
-SELECT * FROM [esp].[archived_crawlprojectjob_transactiondetail]
-SELECT * FROM [esp].[archived_projectjob_transactiondetail] order by id desc
-
 --OpenText 
 SELECT * from [OTCS].[otcs].[DVersData] WHERE DocID = 151959
 SELECT * FROM [OTCS].[otcs].[DTree] WHERE dataid = 151959
